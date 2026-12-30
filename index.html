@@ -67,5 +67,28 @@ document.querySelectorAll('.person').forEach(button=>button.addEventListener('cl
 }));
 document.getElementById('callBtn').addEventListener('click',()=>alert('Internetbellen is nog niet aangesloten. Daarvoor is een online server en WebRTC-configuratie nodig.'));
 </script>
-</body>
+ <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyDw3XU8aCy1selVgbLA7J0OFV86uvpCOm4",
+    authDomain: "conect-bca1f.firebaseapp.com",
+    projectId: "conect-bca1f",
+    storageBucket: "conect-bca1f.firebasestorage.app",
+    messagingSenderId: "223813769308",
+    appId: "1:223813769308:web:092ca5a3cf16a23fc6ee99",
+    measurementId: "G-RN3L14T48K"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+</body> 
 </html>
